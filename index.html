@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Solar Marketplace</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px;
+    font-size: 28px;
+    font-weight: bold;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* Container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Card */
+.card {
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* Title */
+.card h3 {
+    margin: 0;
+    color: #22c55e;
+}
+
+/* Info */
+.card p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    margin-top: 12px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #22c55e, #16a34a);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #15803d;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>☀️ Solar Energy Marketplace</header>
+
+<div class="container">
+
+<div class="card">
+    <h3>Ramesh</h3>
+    <p>⚡ Energy: 50 kWh</p>
+    <p>💰 Price: ₹6/kWh</p>
+    <p>🏠 Type: Residential</p>
+    <button onclick="buy('Ramesh',50,6)">Buy via WhatsApp</button>
+</div>
+
+<div class="card">
+    <h3>Sita</h3>
+    <p>⚡ Energy: 30 kWh</p>
+    <p>💰 Price: ₹5/kWh</p>
+    <p>🏢 Type: Rooftop</p>
+    <button onclick="buy('Sita',30,5)">Buy via WhatsApp</button>
+</div>
+
+<div class="card">
+    <h3>Rahul</h3>
+    <p>⚡ Energy: 70 kWh</p>
+    <p>💰 Price: ₹7/kWh</p>
+    <p>🏭 Type: Industrial</p>
+    <button onclick="buy('Rahul',70,7)">Buy via WhatsApp</button>
+</div>
+
+<div class="card">
+    <h3>Anjali</h3>
+    <p>⚡ Energy: 40 kWh</p>
+    <p>💰 Price: ₹6.5/kWh</p>
+    <p>🌞 Type: Solar Farm</p>
+    <button onclick="buy('Anjali',40,6.5)">Buy via WhatsApp</button>
+</div>
+
+<div class="card">
+    <h3>Vikram</h3>
+    <p>⚡ Energy: 60 kWh</p>
+    <p>💰 Price: ₹6.2/kWh</p>
+    <p>🔋 Type: Hybrid</p>
+    <button onclick="buy('Vikram',60,6.2)">Buy via WhatsApp</button>
+</div>
+
+<div class="card">
+    <h3>Priya</h3>
+    <p>⚡ Energy: 25 kWh</p>
+    <p>💰 Price: ₹5.8/kWh</p>
+    <p>🌍 Type: Community</p>
+    <button onclick="buy('Priya',25,5.8)">Buy via WhatsApp</button>
+</div>
+
+</div>
+
+<footer>© 2026 SolarShare | Clean Energy 🌱</footer>
+
+<script>
+function buy(seller, units, price){
+    let phone = "916304868805"; // 🔥 change to your number
+
+    let message = `Hello, I want to buy ${units} kWh solar energy from ${seller} at ₹${price}/kWh`;
+
+    let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
